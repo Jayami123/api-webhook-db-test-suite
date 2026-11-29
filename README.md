@@ -4,7 +4,7 @@ QA engineer with 4 years in industry, open to remote roles and contract work.
 
 This repository is the backend testing part of my QA portfolio. Most API tests send a request, see a 200 and move on. That catches an endpoint that is down. It rarely catches the bug that surfaces weeks later, like a webhook that never arrived, a number saved slightly wrong, or a background job that ran twice. I check what happens after the response. Whether the data stored matches what was sent. Whether each webhook reached the right place, once. Whether background work finished, and whether the API still matches its own published contract.
 
-To prove the method carries over, I pointed it at four open-source products that work like four different businesses. Medusa is an online store, Cal.com is a booking tool, Documenso handles e-signatures and Twenty is a CRM. Across the four I recorded 14 findings, 12 of them proven. If your product sends webhooks, runs background jobs or publishes an API, I can test it the same way.
+To prove the method carries over, I pointed it at four open-source products that work like four different businesses. Medusa is an online store, Cal.com is a booking tool, Documenso handles e-signatures and Twenty is a CRM. Across the four I recorded 14 findings, 12 of them proven (the findings matrix in [the P2 closeout plan](docs/plans/2026-11-06-p2-closeout-docs.md), section 5). If your product sends webhooks, runs background jobs or publishes an API, I can test it the same way.
 
 ## What that looks like in practice
 
